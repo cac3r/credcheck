@@ -4,7 +4,7 @@
 python3 CredCheck.py -u robb.stark -p sexywolfy -t 192.168.56.0/24 -s smb,ldap,mssql,winrm --summary
 ```
 
-[![Demo](demo/thumb.png)](https://github.com/cac3r/credcheck/blob/main/demo/demo.mp4)
+![](output.png)
 
 A simple but useful [NetExec](https://github.com/Pennyw0rth/NetExec) (`nxc`) wrapper for quick credential access triage in Active Directory. Pass one credential and a target (system or range), and CredCheck runs `nxc` against each selected service, printing a clean per-service section: service header, command used, raw output.
 
